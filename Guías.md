@@ -18,4 +18,4 @@ Para configurar, ejecutar el programa y crear un JAR ejecutable desde el código
 
 9. Para ejecutar el JAR, navega hasta la carpeta "dist" en la terminal o en el Explorador de archivos y escribe el siguiente comando: `java -jar evidenciaFinal.jar` (reemplaza "evidenciaFinal" por el nombre real del archivo JAR).
 
-¡Eso es todo! Ahora has configurado, ejecutado y creado un JAR ejecutable desde el código almacenado en el repositorio utilizando NetBeans.
+Has terminado la configuración, ejecución y creación de un JAR ejecutable desde el código almacenado en el repositorio utilizando NetBeans.
